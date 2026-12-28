@@ -1,8 +1,77 @@
 {
-  "generatedAt": "2026-10-08T02:15:17.925171+00:00",
+  "generatedAt": "2026-12-28T18:41:19.615877+00:00",
   "source": "jfrog+azure",
   "schemaVersion": 2,
   "entries": [
+    {
+      "buildName": "mob-sx5",
+      "models": [
+        "Skorpio X5"
+      ],
+      "androidVersion": "13",
+      "version": "4.09.001.20260623",
+      "artifactType": "ota",
+      "gmsType": "gms",
+      "fileSize": 1600606081,
+      "sha256": "de59759b8ae4755e03a4966b05f16eaa86497b8decde82f8901c511d4b8ad874",
+      "legacy": false,
+      "cdnUrl_enc": "zzofaMilofQNzWziUg9ugrx/b/P5M3++lJjbm8FQQkx40Fr3u/X7bGXmKon0eoqYrAeh3Jl7HWXCM0iUkqwt10dAXuQ0+8uNKOXfblsdhp8h4mccEGZ/MBLbo0Lo0EHchQihyIvEthCuIGYr1kei12owczA2blnRkr2jNBxNxPS0kMS78Ra4PZ7UrXuGsh6nsM+ynW3gsItvLq/eH7cMTpTU7gVL28rNcBTo+JhAlAqDkGN2e7oYippQcepQQ8VP",
+      "cdnUrlVerified": true,
+      "previousCdnUrl_enc": "q00d6LeZVSP16wO/1SYmytLMKf0PeUYSqTh0se3ajlK3EwiVeoRaAa/tM3/S8Mgo9z+x6LG3QhU4wnWxllw7DBVe3QT/bPQ/gF3zAHP/XsrNDvGcjYZ5D7rGipK5Iy92KO1cgRfW+HseS5UihdvIQbV0Hyv9vXq6fyuawoUtoX8JC5Hk3aN5nNcaPcwvDueFgg9bW8petN54dKg8YHWV5H4o6QugWHT4yGxoVnDcacqBlhXRmUE36+u6BYlp0/uZQg=="
+    },
+    {
+      "buildName": "mob-dl4490",
+      "models": [
+        "Memor 12",
+        "Memor 17",
+        "Memor 30",
+        "Memor 35",
+        "Joya Smart",
+        "Joya Smart+"
+      ],
+      "androidVersion": "15",
+      "version": "3.29.030.20261204s",
+      "artifactType": "ota",
+      "gmsType": "gms",
+      "fileSize": 2410023204,
+      "sha256": "4c003bab6186fc7943fa578e2f68fde97a066e7c891377ba75033213d4297396",
+      "legacy": false,
+      "cdnUrl_enc": "PrMH76NxLChjh7prDnugNa8KOiYFe32U1RpICVfTWQIwzoAQpX3tjh6B/nOHlv7QRmiNqOAAQlj8GRjktORUu4KMLg1DkdY2pkurgb+924RBSuA1QK1CsXjbibR0faxpPf3S3eDX+bkQaKQHtL+aHHkcBbDjyjj4YkgkZT0qy2HceMzuWe2/UfFu+SySjPPk1Gg266NGQV9O906puHaSvXwj6WkQgFXbDtZx",
+      "cdnUrlVerified": true,
+      "previousCdnUrl_enc": "DSjZzoucz/Qkfzrj+ehaVTdwOGIBIVNnWMKDKsF1mMpucPU5SohKxs1v0916kJIeRq3f+dCNi9LsHAK8VwrUZrR2f2GH8lpid8uzq3nbw7byKKiqDXouwiIJCxu7CUUKJqiAV31fqQ/Ku3YgBrBbpc587/8rwwzvWiHUMSCQOECOo4yoEJl/ASxYbCCmItfxYLxrrZv2k3BUOEiFcKoMFO/UksyzaljMon21XxJAvZwqic4AdXcYhLlde9PS5oLy7MhIc251Ew=="
+    },
+    {
+      "buildName": "mob-m20",
+      "models": [
+        "Memor 20"
+      ],
+      "androidVersion": "13",
+      "version": "4.09.003.20260923",
+      "artifactType": "ota",
+      "gmsType": "gms",
+      "fileSize": 1703458816,
+      "sha256": "c8d0cccb43f7d83987a917aa75f387ed91ff50e3dfefc1633dea2fd11e4c97aa",
+      "legacy": false,
+      "cdnUrl_enc": "jT9yMq8qM9CTQ/6Fk0d0PhweYajIaVcNO6lZIrK2IlLO033mgoMQIkrUuPDA5jJ09d9a3BuzqrSlHJQlBuNwuymEsHXh++hRhG7HqKojULETJtTy9obFYXdB5WFPjdGIOcVTvzxOHxdFrHtOzG2u3Y+eSdDLl6iMWd230k17d3w7MUXWjA+qnnZFde1grUAHIG9l2arqmJGTkFTcwvLrlru0VDO7f2M=",
+      "cdnUrlVerified": true,
+      "previousCdnUrl_enc": "z/CCRjwj5ik8BSQ7fFBtHS8a5FgAp8KXBjMOBsJUmTXbqQwnI2tXWKO5008qcZOsDR6CBRKrm5zBw5ajoW8JuI4CxemBbPegTERQgqfSczqH5rJbaHcnAl26UN45c0gMg/RfuYTmAvFOcV/uY0u39eKkwqAK0m+fjAM1CQoOpty9ah6IlfWDi7A1xcOcgu9kkTJ1HGHtwsGQmSUGlhlrv5kMeh4icE3R"
+    },
+    {
+      "buildName": "mob-jt22",
+      "models": [
+        "Joya Touch 22"
+      ],
+      "androidVersion": "13",
+      "version": "4.09.001.20261206",
+      "artifactType": "ota",
+      "gmsType": "gms",
+      "fileSize": 1574088513,
+      "sha256": "3932331ddf557086bdfcb50802fa9a32e90483212f507402746be3607d0ff7eb",
+      "legacy": false,
+      "cdnUrl_enc": "gU2h6ctaGBGCEDo62ZyQ86otKs1vXK2vsmoR8nY3GTMywe1R4/iPOixaX1Q0pEyGJ16J/TDHbY/v+DRVYjLGFJt0i38oNPf/IqLAGbgyRNbnIkPlnRH2uemGKeY/elP9E6ca5bbMxzKd184GLftseewQz4CQus+d5tiLfr/qQm6dnVRtoM2m3+vXQpf1KsG7WVBYrkmpuRaMNrNHecCIhv7mdUPA9SgU5vm4GIjgke8nKNqMQ62f9L54PSH0",
+      "cdnUrlVerified": true,
+      "previousCdnUrl_enc": "mG9BnHIQXzzvYAi2XXcVL0GzTTqHQ952yTT8Dn8tn75FnTRzC8oUngROERb0bWokqAJqLPwI4M/+2eeYiDZSK5iJOkm9uUXj0p0/MQdPwGlDQXa2b6ScXOWchkmwbydhkUiv57g7lP8MfmG8RwtZCaGmgUfsxPEnK+FowWC7ILYBiG/WVA/dT2vBjGioccEoTHlS1uGnEhgvE88fpR/A9fwFf+qFm869NbyqAg5czrilTe3coQbXvpJiMBqi+w=="
+    },
     {
       "buildName": "mob-mk2",
       "models": [
@@ -16,56 +85,8 @@
       "fileSize": 1730770100,
       "sha256": "bd2605ba213720e18f8e0d339a1edf99fc31ce4a41023d77e58134d32d1c3d86",
       "legacy": false,
-      "cdnUrl_enc": "0y0bvBphNxQDM1Qoow39Eq/rYS3DFcRLtGSfDFLyW8kbz5tp076P6zTEV9PaE4W3PmoEaty5u3I8DtYsossJA+CrsIdAhJbgFba8yFbpGZypPVVC5BSfnV25hPoxfAfcmBBzk7cRg1rrLjdrYYv/hTf38hhJP0YSlO5FX0k7O9jS7b+xIE/inv/HD6sWTcZR2zz5T7sYv+zeBcWjYHjnq0qok4iWdlcdAAJyS+E=",
+      "cdnUrl_enc": "0Omvg4SiEV4iYuV5T8sr5jbdmJpW4sKG3x2TvlbB+fUpxNPBgnrY0XTyL+x63BfcVHf9+mK0LUwPvCANfFR+oJjYfACXR/bGQmIi11GqitlCtKclggGwHJtbIatZhb224BEjmFcMurAa5V597deiDJd9MlHIjpAjU7qrPdUlDNI1AoUsgAq5GTOuBlBPVpLLPf2hew8btJA/uUet0LdXdJ1gGwEkRW6FBm3zUlU=",
       "cdnUrlVerified": true
-    },
-    {
-      "buildName": "mob-jt22",
-      "models": [
-        "Joya Touch 22"
-      ],
-      "androidVersion": "13",
-      "version": "4.08.005.20260516s",
-      "artifactType": "ota",
-      "gmsType": "gms",
-      "fileSize": 1574121786,
-      "sha256": "5ece16329306c68b0ce85b5c4272d7063434f5f4a28a30dd4a4f94114a9095f0",
-      "legacy": false,
-      "cdnUrl_enc": "/DbBgPcsATeoRCTDIcTKwUuHBG4qvDyZ7IbWE2ipiVheC6U1diaZclCZXVY+aDlzk9sSdigY/9XExz55hJ56fjPl8V8F4gvvYPwgbxDf6KVGt+N06Imfmm519J6zi4NfVr6x6Pwdyhjd4+S/uaAsp4Tr953PJiQJZdhzDOt2gIRa7tT82VX6Zgk4jQaXfvVOu2YYRGAoikrhUn+dXNA3uqZz4rHk1WCDtfg8StTjP9sKKelIZNnQ8Whmr4pOow==",
-      "cdnUrlVerified": true,
-      "previousCdnUrl_enc": "+MlPA9fVzDw+GkMXkx5XEpnpbYRKMhFU7MwX66R0ijBPKpTavOzpprwUmmFjvgnPw+kDKWx3858K6lfR1Uyopv9ojAejf8Oj6RhqTaugYM5Ccwvj+oB6/Ia1l68WTYRD/D+0cw03brrnmVfsjsZHVm7doaBf69BuxpYi8IkDBHiaVsAFabL5K+G+czJnaP/jWvx51TtE/BKDehfOc+hl8W/KhRT5tfZib3E2+RkbvfYc+xdAKY9olAmopys/Rw=="
-    },
-    {
-      "buildName": "mob-sx5",
-      "models": [
-        "Skorpio X5"
-      ],
-      "androidVersion": "13",
-      "version": "4.09.001.20260623",
-      "artifactType": "ota",
-      "gmsType": "gms",
-      "fileSize": 1600606081,
-      "sha256": "de59759b8ae4755e03a4966b05f16eaa86497b8decde82f8901c511d4b8ad874",
-      "legacy": false,
-      "cdnUrl_enc": "TfSDQYrZliUJhn4zWNi6ohJ0gZkegS2DaNsPZeTIq4TqFdI/Q8I1V5aYU359TJYIc2KO2vcci2iwwgunkGvl52hzuATCXHzXXXMNFL680qmvzhG/VO2oIdw9WVFUx7O9E8PVOEOHh/NM5TtaEPf3Hr05A4qMk+Jdsbv24iX7a7+jIr5PIp+ZEUMq5/ToYUZfaeMmFzHAEkK1XxOnKxYepnBQy0AEXrtBUbYBUZf5HjQn29lA3Tk6c98vl9L7vsLc",
-      "cdnUrlVerified": true,
-      "previousCdnUrl_enc": "YbiK4KNvK3EjB3eQotAInEnmRR78pVVXtpFttjRu243xakpgHZN0jzqMJ9yVtoT8reFM2GClBM9shiJ5mu3LXTyYKivBUH9cr3ViwXrElPBvT6ggKApz2s7dc0gvkS5lzZqZUSu/KBPYsvl18bBkDKLlg8Fj4eG/lTYeGIEXI4E8bFG035odSyFHr8Qy7RlokFVFQMId0N09M823Bx8yYQrV4rrMw+VHOzuXSlsQpyAVtVAarmxpJkmF5sXRrdsdvQ=="
-    },
-    {
-      "buildName": "mob-m11",
-      "models": [
-        "Memor 11"
-      ],
-      "androidVersion": "13",
-      "version": "2.15.37.20260831",
-      "artifactType": "ota",
-      "gmsType": "gms",
-      "fileSize": 1571621977,
-      "sha256": "f3b46c606a0cf76e155b5b5cb900fad51f7efa3d2f07cd4d565970cdf72c73f2",
-      "legacy": false,
-      "cdnUrl_enc": "20l7RdUAt1uVKvOz36/In5otEa4GlGObCRHd1rlam8zPv0jf2gi/X91bG8b/QJP3ec1FrVMXRlMCDQfs9uoaFLYNmf5p7iSjDyIpiIWfIkkSkx4w3FwSlOUj17I6eEshD/T2jSS8PRKSgeulcmamI9ujCtsbanl5Iyb7eYW6nwz1CAttKp8LmrTTn4oTPRLD31NBkz5srjCVeuvIw4nRfxGyKHj+z1Y/",
-      "cdnUrlVerified": true,
-      "previousCdnUrl_enc": "nviSAb5QbSPrljwmp3kp+42Q6hpYCwqYibHZ68CXd89PGlm1L6auWbCZmDhu9I4t7dWMiz7CH2WmwhqKlgtmIaEE1BdbumKBl5B1ZnRdcoLLk2IIF/0oY33nCJuj1x4GIzIDltmV58P/DvWP1zB54wbeXE00AkQRP6YIUkaZP8fzsl9Esy8dwBrNvvSUyNwm+yxnePnP3ECivig0sK9yQulAVbfIIvG7jQ=="
     },
     {
       "buildName": "mob-dl4490",
@@ -82,25 +103,9 @@
       "fileSize": 2025102133,
       "sha256": "64c78f4be4d629b757fc5cb24e90b64f7e05f27a421b2035a1ae0f8628c5f895",
       "legacy": false,
-      "cdnUrl_enc": "hCqLBsRBRxYo1kiV/nGAkbmvV3URLKSZxRu3iyRyT+eFFq0iHqaBTX6ybtuOp0XmxZAr3FUnn+ckbYWY+avyl64M/1YlGRXMPEDjSrq0pZRQfZR1L/kxriXm3KeDEOWAOE+LKsFIlrIfbgDHy3rGcHRbaL/rIWM9PedVCbOvZpNV/6MXXa+XyoEU2B2aOrO6jQ3E5BCt+QxBtZqkzyRsfy4VnQYFnkKyCvmGNQDPx/SJNwozlzmB",
+      "cdnUrl_enc": "GSaGrzhDM57FTQoDMLQbYO2s/9Yn0QgkPnUQfi7aWJXmmXnRwRF5dxS9cnwDh22vxNziT94vWWddm5bjRNP4SvfhF4xPdo9Ckj4XMrnQaZ8G3ifyPqWAEty/RLwjX1vFf/kgMNVfmrOPr6jOHojEPFXHRXI984pO7dXr4giR2IsaPx/3tPcts6aq5E4Ck6HCeFAchdslIYvLExIFKq+eFKop036qjPm5yEzOLgEXuDE2kc5oRcZJ",
       "cdnUrlVerified": true,
-      "previousCdnUrl_enc": "ls6LPZmBIuaENc1/QN6iCnyr2UGkCZ7AQ/p/z7ZzErF1fvSz9IGKxUeId0NKLEqzG2M0pfeMNqEkE0Tun3UTWT08AOJYdRGubDwO/pGX3x4RBy6CL/5QyxXsEYmgstCSxocqKIvMNjVAtJtet6DQ6lYJn19rZRo+nsmFfEMrsN43lrYsGNOvyFxA/bgcQRebdDwzC/i8oxycCXHn3T44+pqY6AgOpFUas4aH6xD1W1kijM0c5zTO"
-    },
-    {
-      "buildName": "mob-m20",
-      "models": [
-        "Memor 20"
-      ],
-      "androidVersion": "13",
-      "version": "4.09.003.20260923",
-      "artifactType": "ota",
-      "gmsType": "gms",
-      "fileSize": 1703458816,
-      "sha256": "c8d0cccb43f7d83987a917aa75f387ed91ff50e3dfefc1633dea2fd11e4c97aa",
-      "legacy": false,
-      "cdnUrl_enc": "C+NDYlzxHlluVtL9hvW9wjzdcT1sxRvvno8iUhGBuywqb+wmVeWyTAYzZVI2RwyfM1JB6MM0JteGLMxh6y22IBq26jc46qN7kV8rWwpw86BrZW73Yn36aPmTPngIQ87sU2rtANCATfrgN22DHgneMeJMnL5VwXSTxR74kpB6IbtqyZ/dLeX9Njo1wcTzyOUZulZ8ZSpd6pZG6QMzSqo5WG9jWRjpGeM=",
-      "cdnUrlVerified": true,
-      "previousCdnUrl_enc": "CHkQB369+cBRsF3c6/yAGjB5pPHra8SCmRM29G1eZMpU4y5x8yLHMVOeX/FJ3iWxHuFWZ6aFc2ZTY7VaQX5SxW8pcr2xzSarhy5rpO7IYV0865HhBCxjkvLH8zRTVdQEe/L+6VO2WDRFAZ40OK0WZdcDlC8X1RGsH/cWmGeiB4BI4DlW8kRMFGmNGHGTH5JVwaICjtLByt/UJLADx7Zobcx+jrqqodOM"
+      "previousCdnUrl_enc": "S4Z1rPsEf0h+2WkIn7rR4iLQMR3wcI0HpNTZTbF9uXNIjnEk+ufPNDLN9BvomZx7ZwGxi1juiJmddG6AEu9hGKYUWuPmIOWGCdDTLsxZy5S+mouno2YGmXwyJ15kii+Gm+ldWzzlssBtWow+292RxpvXltPTcCKYQ6FXxte0mkbUt88e5zu7mf6blmafbGvOBAZ7FoJiakaW920thmi2+iBRPoXI0n5bTb7EzPO4GV2Wq6iCCHqe"
     },
     {
       "buildName": "mob-dl4490",
@@ -113,37 +118,16 @@
         "Joya Smart+"
       ],
       "androidVersion": "15",
-      "version": "3.27.018.20260727s",
-      "artifactType": "ota",
-      "gmsType": "gms",
-      "fileSize": 2260675797,
-      "sha256": "f8b5bb822ac1d78f15527760fff08a32d5f4d9faae6d3bcefe22a2ef212a37ad",
-      "legacy": false,
-      "cdnUrl_enc": "Bq6eRx1tTxthgEhL3fAtIZC6c6RDlhL0I+TjeZqg6cA1T29E12EVm3m0OTOdBRRFQ6JDP6BgDSuWaUOH4PYqZYsULWe6MPbfTEIKuieOdd9ynRVak4aiw9jkTCme9UbUYMvyX1e7uH0+unOgmpexU0R/sKygJ9CnaaaoYiHDfuERCuOL3agzXfx89ibrHjlAs+hkikrUUxNMWPvFStg3Hs7FGGrv2RSmf9ZKkILZCUOBxvSFELg0I5CRyH9UER4ip31lRKQE9Q==",
-      "cdnUrlVerified": true,
-      "previousCdnUrl_enc": "WJRNSPZND/A/hObqz1YkDjqfrzyF4P7yXT+HTOEU/mkoEwYMYCsoqFEwW5itYWKXMWT2dy71i28q8Bj7j++ZdWVEijQi5UXAsWmJC8s1n6J5hHwifzfdKwrnQiPcmpHaINa0wg4iQyhztb1uTu27mJWnGjQnIPdY31ZSb+DIgCpCPxwOWeVZfcu6F+Sn+l/Oyki2kwe5innxXK+yeUD4UBS+0e44gLMHcQRwmbz7c+tsmWUQS0R+KLxAXfdeqtgywhUUT5dhmw=="
-    },
-    {
-      "buildName": "mob-dl4490",
-      "models": [
-        "Memor 12",
-        "Memor 17",
-        "Memor 30",
-        "Memor 35",
-        "Joya Smart",
-        "Joya Smart+"
-      ],
-      "androidVersion": "15",
-      "version": "3.27.018",
+      "version": "3.29.030",
       "artifactType": "ota-incr",
       "gmsType": "gms",
-      "fileSize": 53255954,
-      "sha256": "d6d980a312b012a4d892eaa88a76fa72ba63014b33300a9f5b5005395dfd8b47",
+      "fileSize": 48357736,
+      "sha256": "68e0331bae0bcbcbb5a20d3d1b15bf845c3afddeb284decdd55b62df9e346bb0",
       "legacy": false,
-      "baseVersion": "3.27.017",
-      "cdnUrl_enc": "bZnz/XV1RAqBu5ULzaskdOb22fCVZ9tfk6xXJ7HnhTC7PboEVmgIoECFTG/hWFWSCByXiQwG0GUvLHpYp2jYSjxbVxnMptM9j/B4Mv+Eyb7FZ3/DgbmhWs9S3Op4Y51Nih3/cUEg1E/VtOMuEoYqh16My38kVF2yvxMZqu8o6FOP5ADwjOShAsCr8TtoY0gV1slE8ouOWsIqWJln2RK7mFzP16JqFQkBqms/XGl7kKhfFmVW2x5bkLDDQYVcIHoDp6GJNDul1vC9lqCSBA/VXTSyNqFtVr+J8KCteA==",
+      "baseVersion": "3.29.028",
+      "cdnUrl_enc": "cnJXwjD7d/1yX3bArnhvebltA30GES2m/zGJ2R/IU3iOFm4R4w/OAkCptvWsWUMWXjzpSX48qgk9K3jvZDlrL3AXMAM/wkGSb2lk4YmcYGEJ0k1BkX1Q8S/+DK3+NLqpB3JLsc8gL3aflmqmRoD6YRXKHRXRn4s8L2GTkswm3IgKQ7tRsi40a3UrzBIPZVOqEFkShvhOFKTT+qozkV8929WEY7DzCcfyTcAUeqXCD9rVFSio/VXd6xNjFUXJv4//BWy4pLhXYjNsb+8Jn2L9QfKIHw==",
       "cdnUrlVerified": true,
-      "previousCdnUrl_enc": "UfGyoIFLNe5ilnRTZmGAoYI4S4+bD3sSpMhZ8Im0hBpK51rEMTKaTsBcZbcrL4Z6qEY4kvvtJVdPk/Ms8Hf1bL2GqRycBv9/XeiH3GgNp4a8Qv5zb3oWGcG9m9ZUz/2n+g+IQkLFrlQmJkJcXj+nmM646aSBCPTTOR4URngtkYn/NVTFrvEfxTfYFdaeDoi5EhuoVJn+2nC6YxfYHSGxotaCPoOQfnvTYaeeqKCyN1AhYvsYVuGAgP/QBaqby2JSWWzcWWV4YgnZEA7BLntJP1tGhKMehctzW8gUAw=="
+      "previousCdnUrl_enc": "WfC5ZdjlrtPzv1XvK4ev329sI+qrH7lxKDAyKoxQQ31J/iWoadwRmhwYqRScCAV/oODUi6H3a89bowr/7ZWZTClBjl7Zz5ci5U9bFw/M8M2Gf/ez5H6rmQHHt2gl6xN0ubwVuzJ8fdvodOE/zfjX9haBGJkPnO3jAobH8jWj32kDdjlCK5bC+YjqsQgkyrQbWflzA4gQbTV+d5iF7GIQk51Px2+Pyv95JSR7FHF4b8u/c9teG1dIKHjzEwjPVJaHUY4kAG4PT0MruYDxYzJ/rLDe8biBwi/vZ80XSw=="
     },
     {
       "buildName": "mob-dl4490",
@@ -156,17 +140,17 @@
         "Joya Smart+"
       ],
       "androidVersion": "15",
-      "version": "3.27.003",
+      "version": "3.29.008",
       "artifactType": "espresso",
       "gmsType": "gms",
-      "fileSize": 32270316,
-      "sha256": "6d72ce34925cf64b1f8747c72ca9d0de90f41ead1e810c4fbb633cf7dc38da09",
+      "fileSize": 192474718,
+      "sha256": "26f7f8fa6c152b0af7035e927d292f2eef44fdb15b00b8465db941d643617d32",
       "legacy": false,
-      "espressoVersion": "3.27.003",
-      "espressoFwFolder": "3.27.017",
-      "cdnUrl_enc": "50R/hAUDw7neOwVQe6W0Awxex+ajMp9F6c7BwE3Xz7+lZbQf8XnRCAvcOUnKoi51aNutBGR/Of4+JC1aAUUcbBqwX4OP9e9EENuh1T11dtZX5dd1s4tjeC++j2h6/kjIfBAVurtU4ImgnIh70rcs2YQuDJwprQILfeP5up6XWgL6lSsEQIl2qdJkm6FkwFHMYF+IQc6JboPM1rPNcBMG3S7MMI6PJqd7z5a9DbYIWcu/cOc9i79+55t1Wo2d4ZfopATr4qVTDx0drgY4WFwaEaKMwX8k",
+      "espressoVersion": "3.29.008",
+      "espressoFwFolder": "3.29.028",
+      "cdnUrl_enc": "wq3QcNR29HW2qVofHozvmJOGqUmu8ezmhbOXCVQclTP+1FigUm7fKqgjnhcNKF3jaEpp1kulsq57p0+uewgH9W53t3AFefJMpZkfaK0JR0QNqGN5OiUrdWADejO58UqcIM5ISTOOlwCexZmYDWNtFzpAWdnU4k57nZ4P4EBWQZXNpdJUAFdgSn81xBtYQ3WBeq4BU5FUcIWJzfAKvZJbZAgcmRdfLjKZM0KY6GcZp8puhmbF/36N3bEmYz7GcA==",
       "cdnUrlVerified": true,
-      "previousCdnUrl_enc": "7eUB4D+O5wIbprfBdSqGwlGNqXbtr2L4WwEUPxpW8VWYB0pnQXZGlRymnqfA8BgME4PLG2xJQrPmsT+IflEkgQZb/i0H270x9ZsBUEhuxx6MsvE3RmLamPhHF8/k4Nu4WPdZKHpnpzMcS9sExstp1Vxdwt5AlLYpqAsY1/C41/a6IuQXN8khUZQi3OK5NGtrpNj3HGv8bYkCETcO9CGHE2fKssvZ1JEOxU1CrBbyMILwTASqX6UlZzH5jRHY+gwbeo6LfpeyUVfQ095yi7IZYJS8jBqR"
+      "previousCdnUrl_enc": "l0Q6co+wWxJiy84JeO9+/fp6bFS5OKycc2oaKrOlCyMxxfBPwIda0Skms7o2uGkfYTfqCBlVgtnGx2QGO0Gk4bCU3RXSu9xryN4s6q0jRRslHSvSgjYOFqwntZF0YBQK+bA/D7fvmRJUiLA4yvNn7aOuh5iUMGfmiANoOeL+dzTjfRX/YikGm3f6cO5LNKZgMjqCN5Rw0lUIWYUzwkncWrhTIgmC9EziHiPK3rDFjo5hXuyuv7t9xwreecgFVUdjiry+XxjrynRNlNRoV7VJVAqvyVBa"
     },
     {
       "buildName": "mob-dl4490",
@@ -184,9 +168,9 @@
       "sha256": "baa3168dfcf21e4406811a1c0378a8f49eb3a1fbbaf752d1e1fe1740994c8e85",
       "legacy": false,
       "baseVersion": "1.25.005",
-      "cdnUrl_enc": "/xl6YDyIBO6rPpOyYJDdscRlR4q1Wfo6OcViVhUXvRJajzZHUJ//e3F3L64I9Ws/lJzjbUaUY41YH2D3i5hBHJdC/LbPNMGpEbQRvnrbWZ2hnq8zryf9jUga8UO7ly5ersnRxNg3q75pQdMjiOkj0rdDlU98t4pnyuRyghF1JJvu4j4gGUA5AN/fHn//MlSldkqlH5Q2qSbp8MZkpLv6S/biKr/aAVjSK1vpV83o/BAj7+1/hfPtoZAyZFvvhA7YmueQ6mOBjvckhbFi",
+      "cdnUrl_enc": "u2ggNpADABRscYigKlq8We53+t73yQg3utRfyduk5sa3VtfUeT/HNSEbCGSK8NDLAxcHNoLtFWpSujfmWEyrggIWC29LvYKIHoW+66jAy79VfvTEdjGaMGLJmSER6KJDepAQLENWL9vhZDowAZ6zM0iAqZykwdbNH+dZ1e8RvKw3siuTpKiR/1H7L034QD8o8AkjGSGATuRHuRQ+OAscDYMPTVtKI4tWW8fre4dgUfqWyf/wxIaNHzMM42ORKv2E7NCEGEjrTOvOriLv",
       "cdnUrlVerified": true,
-      "previousCdnUrl_enc": "rhdGjybAWmNWdOwVrm7ewk84L8aHZ2sFwR+KX1hL1f7ZXmbDYI2HyUw5DuXOj8+Ao1TjzqShVKx1W9OlRU7CLH5I2o2r2ORbRNU6ZvaVpT1Zm6MR70n5DGz0l3fSz2WuwJRylEJy1P6kRqKzSeUKTtTDt49A2SeBAL0WAsWf3UPiTUDtuk2TnJZqI81PgOrtiTXqb/hmUZfZUi/y6pZJsm11WaSChQEZem/bwI9gfgqeFaZf1PpydD9wyUIkN8jLjpljpgq9M0PSYLJR"
+      "previousCdnUrl_enc": "P6kqgLOZVaLayt7I5ufmjKn+9ARGPLbTIikChw6M/Sno67haUsaStDnVpoBe1jLrn8TOgrR9t8W3vbkwThO+wJhfGEsGKKYmker54flbvA+xGRzo80XA1R4w3yDtbV332+xMXhY/RH+4MVBapbi3BO1HsMzhrXCYOC0lx2u5L6Ewu9NepTGshkqiIi1A0iwQWaBMYfDmG/3/WzwkAC9X5bs22ZyGjMtF82/o6ouBRaBGh3pDD2dfoQ5bGP8q9bHPw/mccrrOnLcdm9gN"
     },
     {
       "buildName": "mob-dl4490",
@@ -205,9 +189,9 @@
       "legacy": false,
       "espressoVersion": "1.25.001",
       "espressoFwFolder": "1.25.002",
-      "cdnUrl_enc": "sL21ys+lbXHz5lfu7t4YUJnjDGPF/gHYObb17hT9/AQ0eX7JL2uhSgzj5IXghnO4xNJ+0UfIFU313EFvoZ9yhlVH87c9MZKNiLTmhN7GbAzU1n5a/9QNsYfNg5TB/SsoiXTC5p7sR2J3v8EDfO1etswPrdtd6dahxgHkxJo3Fmk60BWb31gSwVHroDALPr/tC/lxpO//uBPnyLMto/gacT1FBfBLhebRb+AuX1oiRMYTYWneWTuY2je48zLY9ANAWvqWdLc=",
+      "cdnUrl_enc": "fd40SpeEZ/DVFLkmqImJkJzVPWIWnBQvPPsqrfkCBWPladnU7YtrGod36NAFNmMLDpc8VQkguTZiM2TM1uM7DctxKLLtdc7jlDBL3E2t9a9NrVMw8MWX0Zf1sHpU98KtwqSwLTf7IKJ9gcdNzqQojVIfJt20awHMn5XU0/CfxkpbCJyKIei0YHm31zu+mpZqRfdH2YjPylEouGMJIGALF544U1ueH33Y5Wpzj9EDz/5BmP2GkeSW40IdyMQFiRBi7WOVjWs=",
       "cdnUrlVerified": true,
-      "previousCdnUrl_enc": "o0YeW+D2JuanPqx+4HtuTIhOQliEZYy2g0dNPrDDWmD7FnRlT8dA5i8r2J19+uTiOXXPUMGR2vHZun9KDTUB9bazr6hf9d3JRq9y0En2460ltRIcQHTySgstXBPC8v9u6KwH4SqOgceq8ujgT58sKaUgt3yrVpBsOo97egBN8ef3gf57SNxnlmGFwigJQSj2cPC0ljan4288/Wy8a7Rpsm9C/vn+1efMiJx71lUaDWecW6/SD4rVTcVZLq/+JXfP/95kdUE="
+      "previousCdnUrl_enc": "STYcDWkkg/wD9V/rdwUDCH+ih2oAt+uyZnFhmA2GrqsHbUqpVAs4c0tw9PjTTopWR7pEqT5meX3b3Am3ovMQugWtBHhnfOLfA+NDFSqmulEcoecVvZIJ7FtBpWdb22OQaKLfh/WJ52hyY85EjurC7cQCUBo1BcNx6gaMGjfZTb2RQb2iILWtjdjePYwXv5RseWuFXnO2b+Ka07KKUaMFgi/aKbnoyWh2LHkr3X9JmsjmuREb8ZBpXbBRqsWlaMfCApiNjLw="
     },
     {
       "buildName": "mob-m11",
@@ -215,16 +199,32 @@
         "Memor 11"
       ],
       "androidVersion": "13",
-      "version": "2.15.37",
+      "version": "2.16.40.20261103",
+      "artifactType": "ota",
+      "gmsType": "gms",
+      "fileSize": 1572017041,
+      "sha256": "29f79dcdaa35a3c80f223f925173ab71015900bf200b30a349a73596800162d8",
+      "legacy": false,
+      "cdnUrl_enc": "0VN2OUTz7Yw4zyn2vyY47BZvq58sqH/2YBb+YhZVPjRwZBgEPYD3t/fvcvwSuLTcqYXFN+9S83X4Qlat9qRfKLpRtADJVUJNe06t5pfiHfjRz4jdK3Cvn55O1blsTluLZFNMN1eK7EjaPyHVptPg5NK6y3SXMUXQUatskYinGwh9cG+V8UA5aeKTdMkhuBR+YZmC715jUOVgXizaf1iQQ6MmiYS2KWd/",
+      "cdnUrlVerified": true,
+      "previousCdnUrl_enc": "SKIEz38ZBW2vWzg0izl8zzvKkMm6+AjokdTIZxZacoXXIYTYkGCcDY5rcYSp3eoWCuTsgcRRStr5pVw1ijm8V40+a5odpC4l89ZqG9DUwxGYGhMy2uYSpO4oQ5K0O/i8HfpriWtNCz+hz+a4EqF06zq/OZ3f0+OXkcsLXb9L+PdZT6KpZXKlUORSBi53hb+18ZSBzFBLNRdUiR4gmXlFPB57sxh/veuh"
+    },
+    {
+      "buildName": "mob-m11",
+      "models": [
+        "Memor 11"
+      ],
+      "androidVersion": "13",
+      "version": "2.16.40",
       "artifactType": "ota-incr",
       "gmsType": "gms",
-      "fileSize": 152823085,
-      "sha256": "0333bdfd9f972657bb423601721b99a4ab38026d19bfd53bd77ab14089046b74",
+      "fileSize": 16003106,
+      "sha256": "99e4fd2280cbb04c5c1e6fdfabf4bfa6b8edf25bdc0c54524aef27cc8c282f52",
       "legacy": false,
-      "baseVersion": "2.06.14",
-      "cdnUrl_enc": "Of32vcXS+TP4m+rPlupGbolBW4sSvVuz6TCISwPQjHtjg2Xp6c8/ZL+9xRHjSrLR63iophMrbz8OA+xi216pCXUEW0cllUVxANAkyfFcgX2H+U6LsW2++21Ey6HdA4XXqYrhxyiiIM1j2kKfrCwZGm5AY+H7uBMRKFC5pS8RHnondjOZI0teHjhbeKbcpYHBBHnpsVknDNt/crHnUpGTGs9aWVqUarK9InO4GUA76/3Yvu9CRjvC8eQ6iLJS",
+      "baseVersion": "2.15.37",
+      "cdnUrl_enc": "g/Fz8IE1L7z5zo4JYRR2fNb4SpBV44ySCqUg6BAtzTfj7U3odkFyWRLrzpgd3jaWfK12TYpCOoCrhoUHnBVfY9F+B+wB9qQuV+3/ZnrzGoQrNnawt4Zwq6V8wIwBDUQ/wsiEkvd5Z1a9xMd7VvQZkFxeoWQG000JdQKs7clCeBClClgjoq8Czqn582cjJ5it/gI1hAVAMjVqWO9yhzbneD+0D+rni0Vz29GPFk08qeAi3ybL5OlMukGgk33k",
       "cdnUrlVerified": true,
-      "previousCdnUrl_enc": "kujqGig2vIf6UGMbdDxRKUr+YKS8bQ1ktO2Nf3PQppU4hawkiN+j4nAWuh4nVCfFlO5Xp0usycpSYHmbTwxQYz80NfaHQ2w8okeMYBA43gYg5nWag06rMllC0RwuEYvmZy9jn3WS4Z09HftBfnUmPicF4u+X8hzxWqA5qccOzkNMHkeem3nza3ihZMOvFOmT4z8qomzhhq3jLS4L+8aw7ntZ78JjNMg7recVEGGCPqXjXEWYkMB4uVUA2NC+"
+      "previousCdnUrl_enc": "TiUDbEebVsF3ZdTpVM+LQ5y7Udk67C/PX2/HfxToN5aKLOShTwPOHTcQogitB/rfMCtJ38MkFsKyfSuRTxJJww4MWJhOR21LjzHZ/w7rfwn3YP2pROMCb0D5upctZ0R9ep8y+SVyE6qskAQd/8wJCMPTU7YZK8uw0PsgVvyoTUtS1qhfraIjo6LzkTU+QewdJN9LkJMFPGliu4dNLufewl7iNUWuOy4Q8S3Hvb4BGTYlxkgHrJMCgmXAwZl2"
     },
     {
       "buildName": "mob-m11",
@@ -232,17 +232,17 @@
         "Memor 11"
       ],
       "androidVersion": "13",
-      "version": "2.15.37",
+      "version": "2.16.40",
       "artifactType": "espresso",
       "gmsType": "gms",
-      "fileSize": 20290042,
-      "sha256": "ee3609341a8e7c22efae84ea06b63a83821406582df143d7d915d6e6a2a220ea",
+      "fileSize": 20290050,
+      "sha256": "54e3968d7b8fe17270b6c494a8a0b758797b23f5eb12b7345cbd4845992a41b0",
       "legacy": false,
-      "espressoVersion": "2.15.37",
-      "espressoFwFolder": "2.15.37",
-      "cdnUrl_enc": "fX+mA4YWoN+z1dlPKEdAA+zRWdjHV2Hry/Iiu6i/ojSRH82Ie+37e71EBLKIqh3JdjSyn9gMzeFxucnLHtxpKcbf6NgccPVE4se0bleIqI1WO3dOWHj86vUCD3mjdkcxAFr3m9oeYFo41eDt7F5i9DsckGhH1fnEDJ6HWNkLSAznlITzpsTqjEIGopISebQ0WecvvLJuXzRrXFstasrTOnQr/Ag380A+40JLKX2SAHEmH6913ZdNGHHm",
+      "espressoVersion": "2.16.40",
+      "espressoFwFolder": "2.16.40",
+      "cdnUrl_enc": "/lIk6FV4qvocJNA01bNOV1dLhi7acC/60kWbvpvXdZ10nYIQvUq1u0+1Pk+xVP1GnL89kRlMn44WbcApdWYeYyg4UJitt4Px0/W6wLwlxDiRrSzBj8oQUOjqAdmv/cjhVEJ0rtHU3MtCpLVxF5A7qG0XN02s4v2Wd0OrcQJTwGvgeUzYJs/Ekv64FfsMm6SPt80nZF0ekasdvYewEtdD208MVhFAi9KDtVj29iemcg3Sn6gg4pAVIJvi",
       "cdnUrlVerified": true,
-      "previousCdnUrl_enc": "SJ4nWH5m1ITfxrJK2DEkOMnUHhTMmfuNai567BSXh/ikleMHYr6hqEqmaYtBywtZ1tG/2e99RrnLT/hb10tLry7D3xgvpPaSmQtBwbBm7MmZVTx5hdyw/NzycVsoeNtRpOBH4MFNGPzNFNhWtlInxF/llMRCaWTt0T/Zfjccoo2HArtREnewuvBsEsQ+unr0baPKAtxz/jyio+/ixPia7SRIX4WT7dBnI7QlBvf2rm7moUCNa8hR5rk4"
+      "previousCdnUrl_enc": "zs2KAl1juynAtSvRvoGkbJA4tLmanaqaoPKe9I50Ba9s2T3SIFmvlhoNpLENMjcRxeA2L4xTQzTEgBhZa4BzOTKWtsS9pKEH99h18igkMmDwWDEEdgeBiqIA/58gjz2F615hYWvzmZinF9Z2k+xhqvWkCe+2WZwD7KYR7+Ud3gWSd/hmWAk8qlVxGD6sR1w431FH+WgJhV9qW8Ugz9WM5MS6cWWO396vr8+UlhPkdLvbq0AMJzGI3eri"
     },
     {
       "buildName": "mob-m20",
@@ -257,9 +257,9 @@
       "sha256": "6774f4064715bcdc3fe8fb8e4a662f787ea567955b29ee35c5b36cf24e21dfc1",
       "legacy": false,
       "baseVersion": "4.08.002",
-      "cdnUrl_enc": "DIgSvUsAgxTAqrSgXZVMUTJ6aVCtEmS59sXy8l+YMe0f6w7Mt0s4Uc13qJu255/l3Ragweeil1ue9PouIz6idqyPRx2R4GMx9tVvPPFNJp37DjCJqjOBFwovP6yXkolcS9iMSHu4iorOVThdVVTaM3EgRRLvjM/ANmKh0CmqSkvECwmh1gtgW08/5aFO6KjuCfsRxqLykdk+EntC3rrpZHwZ0FdRFOiDPhzS3gWF8H/da9bpSwNqInNa1SBl",
+      "cdnUrl_enc": "598aO37IdntM0h18NrQHP/JHafEXnWTC9meHwQIGb5+9yPIl+bvH8ky/Bw8DpLWmy+63iUuyhnSYR4jeBYBkAzLQDfAla7SVviD4QPOZx7uC4njo3pNLLacvtupmaRFfNJROzLiSjNPZGJIsLAYgH5yxNuR4KivOd+F6waP++P666YjT8DK2Wa+0ZZYVdJmNADmIFr2nd2UmtB6UnEZ7LH8w6ZGHti8PJM2ZpRcuFN2GNoiI5Tw5Mt2IG5UH",
       "cdnUrlVerified": true,
-      "previousCdnUrl_enc": "u5bz5n/zbTfAhTHRchU5w+WmkzZQC1SDqQXX0vVmOSd5u2xZHZYezVSVeLXYSbtwspme6OWHqkY3oZYELDa8E5J3gqk6/9lx1A20Hw1CMm/5uP9BaGKSmH5f5VE3cdGBEBob6SC6y/t3A5V32KqxhuUWSyNaEIhTWGIVNXq0VB/Hv32jW7WkhYZC8sXCpkOgawlnokPfEOMaLoAYHop5/JK+D4MtOGuKX0fGXPmiD27QLHc9dVDFXiczS6lN"
+      "previousCdnUrl_enc": "J1wuX1GXCwDTTteVlW0Cq5voA0QKy/5dQkzvcHihV/BbqhHTv9HbKfdpM623HhSJzqA3XTZPKekO6pcYU3Aug71mlwqdJpsVmqRpVMeRDyWafAq0vDA/E7PjxqzClZ4lbrLJwWQ7uPDPu1j0PjdLsrPkXskQlCiwOKEINasEWm2ws2WO14DuUx+EaqS7bdv5v/B9DaA62YMrLptcmbUBaiGPn00ge0g8U4+5xdBk3zzEHI2FO3spkfjOMcTC"
     },
     {
       "buildName": "mob-m20",
@@ -275,7 +275,7 @@
       "legacy": false,
       "espressoVersion": "4.08.001",
       "espressoFwFolder": "4.08.002",
-      "cdnUrl_enc": "EoI3MtDn83JeJrSRnNwbwxLq9v/0T7wfFaaKozApZgq7TkFIte5SkzTbra1l3dJTWWFYGQlc9uCw9L2hb0/NhHoRNfJyDQ/1MZzDbTmxeJRJbzQrcmdpaQfqwdq6M+KrGUEDiZ2WOK6SaS89m1zx38RSTg6rCmB2JCoxPUHbuFDdINThKWcluZfTH2lixF1xBhMVoldOljxVVUay1aoIwiKJtUQCRUdOoiqXisBdIMZl9UQkpEc=",
+      "cdnUrl_enc": "x0Zd+XsZdbZ/maxped4kWn6w5O82wvpGKEtWDSpQDQ10yFf3S+Mud6gMvpBKsAfCtpIEwiSpYDH+2lumeGIOTAs+GxFggFNQS7waCPC4M3Y+tAOj0uG1uyiTVMaG5aD+0TzL6iZ0B7xJgpOTYIgbiDEdKFfTR9J6EoKxT+k4uIOmqssN6BLpp0QSY2R/LIZbqkiMvm5AJzfOMl8jnwdE8t1bhOOlXs3EwT5fAM1TJPofjVeEFus=",
       "cdnUrlVerified": true
     },
     {
@@ -292,9 +292,9 @@
       "sha256": "31b7ef0f75496ad74ae90b3de1b34eae0f2134b67bc5628a8310c190343d211c",
       "legacy": false,
       "baseVersion": "1.02.06",
-      "cdnUrl_enc": "WJScW3gbfMRekc6SfnQ/EKrmBBC10SLLwrqW9LI2XafxGuJ4LcL3X/QThEkbWEOdgqLicoFjCkcLHCx7ThvDgZaz3/AQRD8Eja/ZWNVeFI9jRzITiahVPR6Z1yr+jqNGA3Fb0s17VTmpK+MPWppMWi7wYviQWTylVcDO3TX0IIhXp2olG0UuchPscOdsvv1Gz+6FLZuT67lDAk8cO2UczbXP4wCjd2iYdr5xogR9ZOveKYHstCCsteJfhpK41O4GWSo=",
+      "cdnUrl_enc": "3h/oBxatwHlpmdSxEGaR/ubUyrpVLVJliQi+NyZLgFlgroyxuFTMRmlRZnI881dJ1o4LT3KSxCr8n+4XDechNi+/digic3ku0M0ETAZAmHYEAOsh164deeGe/K7ptIhHPXisbK1ggpiPNnLGYWL71Jbr0QEvMTn1ingnyCbhZ3vMDNyA/bikFhV0fPBaKVt4IJQ+5YWzq13/nbBOWx6TrNb8TRYwLliIywhfWtnp8ek0G+/ltljMvA21G2cjn9OBCIw=",
       "cdnUrlVerified": true,
-      "previousCdnUrl_enc": "MPW4xVjLqI5h5O00+jYC0oNKDWwVkmnITnC7Qc85uHeuv+jRgn/3aA5uC5qA72WunpxSRTbwpY1XgHCGyP6vHsQiV13YJPZZnYYl3xSv5EEIIcbQKgkOZW47hmX/kJN/v8W6sTNdXhXvKOhiQcFK5JRLVPzCEDrh4pKSnw96nu4otTpBoB3hrVdMlv4z8OEf/Tb/YdBmezjp6C3QpjXMRkFETDUhbnvdc5+u/7bb2CLbgsU2dFagMI0cWy6uLC4Skbs="
+      "previousCdnUrl_enc": "YJIurOV/FccjZR8AZZ8qJu98ta4FoL2YrjxwDBVpRnWwf8jQHcN9YypYipuTitpbpKHBBjeDZAVjrc5H8P0gtDYxV8VZsbICkHKtJu+qeZFueW7aEt06eRX0K609vwIHml/2036ISMynV7LwfgeH0kP/nfqxTr0eaJDXnwrLQeG94AMJxuw5cFOyg47YEKwag9+JH4G9qQQHcUqvnaLXbvC8J+IKRs9KUv340Svbgi5vKbE6sXc1XtpnlBUwPzuOjoQ="
     },
     {
       "buildName": "mob-mk2",
@@ -311,7 +311,7 @@
       "legacy": false,
       "espressoVersion": "1.03.08",
       "espressoFwFolder": "1.03.08",
-      "cdnUrl_enc": "BqIfFE8tnTA6w9EV7yNbHMp+3Xw3qZ6RUE/SgJHBcu5qfocOuG2p6n9Kt2+I9C5S6TSriJLp4TytYbnusH4+477SpP8E7tr8KvHPCIl1agaqSp95fq4aDBPv7+8FW1rS/OAAjKQVfJftI1KBwQ8iy338tyrNCQF2eUhiwgAkhqpCKNHsbJTj1A02gCEtXIdTcjBgUdbfbC7kAsrMWxPK6Mx00AW/iINc/lzFUeKs2rjbNEm1oCOQsXoV",
+      "cdnUrl_enc": "s2StpqjyrDEuYd6SMARIV/E/yYi0wgwuR9+dWwn95Gw4ArnPSDCJpWdkv3cWeguu43I47XOG1b5XVZ5Q7J/qmwyCe/D3HCFad4/q5dSiIgffU+xfur04SsITpUeuzGUCsxRQ4MWqveSZtJm0egl4sLiPUx9JsdZ7m3ePytPlpbhw+xUTBsM1Ut5Rkv0ZqQYQ+3x+X0oAhqAUMR7Ee2wNsCJciL3jTOdhGSLsji8tLngf2b/HDc3o05lY",
       "cdnUrlVerified": true
     },
     {
@@ -327,9 +327,9 @@
       "sha256": "4ecf85d95e379240c9e130cd2e0a89b0e473749d0658a3561c4fce55e434beff",
       "legacy": false,
       "baseVersion": "4.08.002",
-      "cdnUrl_enc": "giMLNEwyD17sVbevKCYWhLjEU9RbLNZCeLq4srMI9s5ZAGE0ym6bVV0YTxr+S5Ormrjly+qzUixDh6WPz5BEKkuz7Jxd/nEFh5kCDUbefywUWXhfAVYybSOTs/7upknE6MiUqt2Bk6E52+4h22hoQTzkZJQ1loGat7QlYskhJV/PtypXk1agbeVRstyc1cm0UPlF2KfomJS+hDQgCFD7mu7nhHQYP5yAmdROwDkwVvNHXA0oLHErSmzVh5Cs61ZMbO75SBarysDC8caZ4KyWMQU9X6qp3Q==",
+      "cdnUrl_enc": "NjCQ7zKUYL4Wkcj3QLZgFkdzRS0bU73y3SbvMLTIDroW4Sd00s9JLENts/qkdlGjP86byR4J/rbqWDw+GuyAcJa5LWrcfoemM/1tU5AyUcK7XYf6IAda+JZdtJMvx+NkRSvGaHMYpNnTLOxLwkQzib47t1ysZGxcSdgfrfLQhhFfy11Td26u3uQkDZ9cJ+7CJp20gaXtz+c1tYohuSnGxHta5N3sGPJZL85nLomBCCXNsuzswnfE8ZMUtlVQzDn6xe2pagFN/SfBN95sohIBffYFwUNp5Q==",
       "cdnUrlVerified": true,
-      "previousCdnUrl_enc": "IJ1HcCL8kCYtc1rKB8DzZJyHjOnvzTzFzf13vsHV8jubrIcLbSqgUQYPmkOexGtfvp6Hzz3mF5a5F9kV7ted2gX9+b1ci8N0oGnyZK0YGCFwfSXkFNKTsFZjdo89SBjfFg4N6H6JMe25Ak5Dn0rGvL6L9hA9kmOceajKWH/5DGEp5QUvpumdzuQRbEews1B5Do0wd79IiZ33R90mgxeVlk++f7Y3ImhNTcNBhDO/iwiQ5CMfDhm7tuDC/RgJIirt4rtY+0T8fUyKQFeS50aYFDzwU4NtCg=="
+      "previousCdnUrl_enc": "5zQq9NzdJFxDwaKx7NoSZIfYbFoEfK+EdXJ8bgKl6Bt8rCQ5F6hA9EtYROzubKdkOlny1C/Meh38/4I7BuGdvxdWlI6DOd7GiGqQra5i6+YC15Zrt1p3ljLxMhpE3ZNSMlmEPNwoz9gZcc53V0i/pIKGuwqAma2EdfnlJMqrmtkpKlhHaTSqV1+Sc2zBhvzMHsk51OxEguVPsDbiyKpFE4rYLx6UzaK9ux3qCyIcFeLEOULMQ1GF8WWN2RGc7uLZFTt+iTymXB4cs93cj16XKXdK7w1VhQ=="
     },
     {
       "buildName": "mob-sx5",
@@ -345,9 +345,9 @@
       "legacy": false,
       "espressoVersion": "4.08.003",
       "espressoFwFolder": "4.09.001",
-      "cdnUrl_enc": "qnAWcQF0EF24w7NWlS80aqOG5x2JAQ3hr2Vu336jdO4g81ndTzpkVhGAytv5GcKJzM9gMV1mvwfqZx/9vxI8OAtYGBmX8AXVaROBdPGEJSGrcQilF/+PGeQa3+EkLvxItI3IbarB6h6+bdrsmwpv6O+QozoxooBUK6NY0iRwGZ0j41C9e/crH6MUxtP2RW/Sj8toiklngj+dJIBRuzZ3AwFMqEwQlM7qt5obkPlouD3CpLuMpDiozw4Svnwnx2KsIDU2/fxYwdYDR2B+",
+      "cdnUrl_enc": "bJu5UGSlWoZgvSA0xdron9Xdcy/4D90HhsP+PpVWVHslX8fte+I4tl1Wik6On3yUdzdIMnZK+/yT1zEQzuRhiXZWeNQmr262tuQZvsnKzuZ11QyQKAUJhiYUksn+zR5mZon3AnkEnWhMg9XZ7BZlT0IspXDMEWe3GrV67CtsMCPckX6qqWA+9lnmJGkbG8tyc9ZBdOv9iuPw0RGDHOOM6VrPk68l8rkbNJxM4TaLmeVH8DAkHJgfMH3kdedYRt0uNehYQ4I5QPcbGmYO",
       "cdnUrlVerified": true,
-      "previousCdnUrl_enc": "If2d2R0QDLa2zTzGYfujuRMo92FlvHk+Ci6OOoY8kYGPqpG3Gb/w7UeLQfW4KShPOXn31RTgAbacFz9A95scwj3p91HHqKodk8a+pRcWuv3/73rnv1JgGcvsJeNXMtXdyw9Bli63ey9f5ywfFacMklqibUeoGoTyDwZqvxYmWpuW44vQX1r0NKloaG7IDxVKUYcHDhpi/WdwToP9MOuyEu2DhNvvBjrmUd7H1HVYokyyGvTnrlv3jQ6pb8T7aXn/PIFMC/y9mt2Laex6"
+      "previousCdnUrl_enc": "m1a59M3FHcrVSb/6YhtVIjWTAjDAuOxoBtpralCrEuhiYWJhL2GmQ8WYnTksvtMVIjdIvNmWQ+0VuT2VoAC4crNak2Vm4PiTneSL0nPGgLqABlSvpw5mpVUvrxvFHUGGcOYFKnNWxHcnp2pv1iDorJtzzKK+Mwk2uz0rdXJF/OO8iPpMxJrAj0hsdkwrTWdxNfH3SM7kPIzu7zzlGGg7IGBV5cd9h0BEFdDhNqjj1Yxd+yD8C8k+XYU1vKPmkDELIbFt1NZSySmzso/T"
     },
     {
       "buildName": "mob-jt22",
@@ -355,16 +355,16 @@
         "Joya Touch 22"
       ],
       "androidVersion": "13",
-      "version": "4.08.005",
+      "version": "4.09.001",
       "artifactType": "ota-incr",
       "gmsType": "gms",
-      "fileSize": 19301345,
-      "sha256": "87175c71326ac6f11f8bd591820dc59ff30ad69d14d36b7c998ec260e0c459bd",
+      "fileSize": 19326040,
+      "sha256": "a8107240195bd98746155fd30f1c4bb1a9dc694e18f57f23d5238639f7e269c3",
       "legacy": false,
-      "baseVersion": "4.08.004",
-      "cdnUrl_enc": "+i6sDAMl9Os/xYuEkdglMk5Ysd8Ey3CeLh2dioEM7MhYuP2ds8mwFnBxWoQsHhjMBkIHKxd+oM8WJwkUwviSJ2JH0qiti8GzcifEGcpYRdeTr64QokkGVAwUHsqLTX2Zrt4FeCyf88uwPOkJdcjD71Kvx+4X7KP4W3p3r2sZ/R9hSjMt3BZEMgTQGHRdtP4+/+ERfikjey77gH4v93pchfLLUzFBDK8yi/VCWrCLX22zx0WGqbGrm77M53yVfNBq5DJ6eOblDPdqfA85UlrV+SYm8g==",
+      "baseVersion": "4.08.005",
+      "cdnUrl_enc": "s4fj/qRwz3sGU+Qz6I3Zvyl3GSQqxNIhxSIlkIvcHVTaytvMS0/u/Vdp2cUzQBOpYr/LCQT/2t1IV2x80k9LL21gXLTsR7O1IYAT8mAhpULDtyuNRuF0EswSpCtciE9Z+YeRM4IquJjr+r2PeA+2ojX0D9LElWa0kY90qoUtt8VcTsOjXDOZq2/KjW4bqxXxr2RYLgWIg4ETKPFKiAxlivB7Al6WCWVYEo2628jEdfhxcEBWbEF+2joSkZNRD9ccOno0I/ZAv96HuFM+u9Ms3P3bfQ==",
       "cdnUrlVerified": true,
-      "previousCdnUrl_enc": "C4Mjpezjq9rtktJi43v0fAJi9Dy8dkKx5RNuEZrT3I1djju0hcE4MqZ4k97lI1849OjYE+7DuHRx+ZyLib3y7XPUYHCGJjPDCa0rtsL3Pf3uV2Xo/AHFeGfb0CueEqGV/zdK4h2NagspxMJWjQo2LJZ2x/vpg6+mwQkPp4U+XdWPMXYCpqALv+uZybU36r68Lhfc8vweQ7MhLcxei20nSvbDV4UfLYSBO9C/h2VQodropNUrmaZ37x1ZJ+02ib76LrmjMF/vTPTrV7vsLrsmuYQI9Q=="
+      "previousCdnUrl_enc": "C63eFvTlmcZU2+050svPCRf3sS5r4BtM7ChctLBqwpmv628wUxznKTF2vh88EoOAb0pUumSoRV7fgWQxHjGosySLfJUEu6EIDESjmF315eWDc1dxTRrrQywTAjJhYCEXHv3Ei4iBYPja29Pl+pJJ8FCql3ttX0ztHmvTbk4qb+1KA9Oulo83Stp+jMlzqd8n36K+kaj3rVNonzEHYsY+z4ZhStkrxCtAsuPIF97AebaKitM9h+mzQBi5ZkTedhp1oFh4C+dHfdPlsDWwWLeHOTOtyw=="
     },
     {
       "buildName": "mob-jt22",
@@ -380,7 +380,7 @@
       "legacy": false,
       "espressoVersion": "4.08.001",
       "espressoFwFolder": "4.08.004",
-      "cdnUrl_enc": "dedb9R/4iuhKAP2sGD/gnyCNqBaUU5zACrV9gZlAMyECyMU3lVt438+EUwwowu7a9JkTU456BlX8XjNJfF3ly/7jOe/c5/ui4+mKwWFPhrmlr+t6SXHeHNBUFq7dQllBf4zPUyVenGuVsrPxrkdIVcMwwiCLr0iuV9txZMMdtS/Av6GyidKYoxPzn0aNsouRdfyAas6rinwam9am8SDMdK655uDVQ/bv3kT5IGzw2RPd1P+GYbWGm0Oqj5HJlZy5o3j979CcaJHE",
+      "cdnUrl_enc": "WWi+uDdFAfhcawUJNHyiEhbH+6WmOonfZyfGCW2A2qu3IRrwKVb1gzAc8CUDOtHDcc3u5rLSCnngNo8DZo4L++/7lw7RRezfY2pMkd3OC4I7RwzTVt+a/PBc3sfQtmZ1UtuZFJKQrL8oNtsFTSyVcYqE5M9IeeCsVG1AuxpcwFv8z23cSsfR+dN0zjOY/VmHa/QtmqsijRbwmh5TjRj9IQCkseFgEm9eXWEU6fYvxoESSY+YiQr76mCOiU81ZF4/K44S10qX9Ys6",
       "cdnUrlVerified": true
     },
     {
@@ -392,15 +392,15 @@
         "Skorpio X45"
       ],
       "androidVersion": "15",
-      "version": "3.25.011.20260625s",
+      "version": "3.29.030.20261204s",
       "artifactType": "ota",
       "gmsType": "gms",
-      "fileSize": 2335101150,
-      "sha256": "585ce11fad8efd95eb46cc8885bddd396a001c375e63f57670f02e022876f2e0",
+      "fileSize": 2410023204,
+      "sha256": "4c003bab6186fc7943fa578e2f68fde97a066e7c891377ba75033213d4297396",
       "legacy": false,
-      "cdnUrl_enc": "wl6XNnxPTKd8hjcEi9dD013D2aVsLFYIerrb0ZYlHOTzFgDlpMZMye/liRVRHM8B+rd5hjlQgmzwXAjiHED7jJZfkoid8kMg2M7e367HKorWt1g6rebrBlW//Q0TBoHhznnnwO9jzIc9Fs2BkbjYPeijiDIZJps19ARvLa2NN3z2k7lgjaC1Xkb10/yJj/aRysSyADovz75hoB3yRDCH84wpyjceWEmSEJZW+zxIkqDzXydloYbk",
+      "cdnUrl_enc": "UghfKD1A1ZCowJtlfUxk6HFyEvsfIDLqw0v/U+R0oKZkgvm8l1qcZG8DFyv3t+1P3hGGhuJvyCnWvloiq91l9lM2/7t8d5bh9+U7Ho4WIBZ0WbOQ/cKeePkw9FDfG3FwFCTOjN9ClqzpEN/wK2XWRcA0xbl3kRJtbw73AB0JkbJGWfBYPUXqYn42JhGo4vAh4X1Ee6xmZseJ3uTKmCasRtoDRrriCpL+OZkk",
       "cdnUrlVerified": true,
-      "previousCdnUrl_enc": "zTRVRE5jwOWxdwsNKzCNslbsQsbrpQKRtyYI3wcBPpeoDz8pLy43FZC2gbhGSMa/Ni43NoutCn1SaaPf9cxlFuW7XZLT3Rd5Xv3TesOUCl5DOqYqU98dJnMYJtUObE3p2URs72aVpGRZ3URPC5yxFFAlJNtXXQxxup6LZZONAdeFSPEGyQnN1Lw7UinrsMNdo9ImttuPZ0iJIvF0Zdpmc6opj6EpRdZ/2YlNFP0Q/ZelaAtuCU01"
+      "previousCdnUrl_enc": "f3enTp/BotV+F1TNX/NiKTyM3Zxacz7wfYx37T9GdYDkpzsKVOLc+W9K0ZKctWuP9Tdy+w09b1UfTW+fCPR/jOQ1i1RVxJf8kyeEXlKPTbrIWKOnbiPqNvs8ch1D7Ej1KeOQCgfs+3Ma9S5FnnoTeh0JGko3dS5PvKdNq5DviI3QvLkbb5INbTonpF19bJ+tCjFRl9G2OKBFTaGtQpJ6J3gdChzw9XUvBgpUyjJtJ+tyGP4Q47wF"
     },
     {
       "buildName": "mob-fx6x-sx4x",
@@ -411,15 +411,16 @@
         "Skorpio X45"
       ],
       "androidVersion": "15",
-      "version": "3.25.011",
+      "version": "3.29.030",
       "artifactType": "ota-incr",
       "gmsType": "gms",
-      "fileSize": 58765928,
-      "sha256": "2eefbf8eebb92b96ff4ca8eb8d2e364795e5ca55619419e5458e3986eb491404",
+      "fileSize": 51171765,
+      "sha256": "33ca6f6d5aa8d09ee93438d26d3b563243793fde870ed8191ee82fa77cc82eee",
       "legacy": false,
-      "baseVersion": "3.25.009",
-      "cdnUrl_enc": "bWC+0eUO4Oi4dOeFvrSnrtsPoZ+ZwfTeJ7IosfGs0RLvp1AkhN41+sQqk99G8BmtJXWU9FYNgjkfN8/3qW/0c/sjZQ0ZoyCOoNVfK0Ub8C9XqeT+kmjxKv5iEErrX5vw/WBXyS9V2sBLjNvVnOz5e6+kXuIibuE0BDw1jY+dGnFuwEqArBVABT9vWScDu5fbRD1fKVyfxG7LsTv0rUdgdZTouBZUb0wA+cvbVJJHXC+yH0Lwzs2Jb3iiLIqA3RyvJRXhlkFTXH53KufP",
-      "cdnUrlVerified": true
+      "baseVersion": "3.29.029",
+      "cdnUrl_enc": "zqODpwCE0MFTExfEs6DM6+FlLQo0qHI1zGI0b6LZL4I3onAySAKCMR4WgOa96HVtrjke/ayMyO1qX7Fa5KuKum+IovvdphQ6jN9k4H8l63xn6I443vTMZ90vfL4b6Rrb3AGd96sUcW8FvXzoggRMG4B3wOEa1uWwSqzmPHqXzOLP7+ma6whLAypMXZ8QIsDLjNOlw+M10xh5U9gZLkyKUFlYWsUJtqN9TscSZIYEEkOkHkOeXQzUqzZ8je6rAy98IaGi+olTz33r0+Pe4F9uofxMsw==",
+      "cdnUrlVerified": true,
+      "previousCdnUrl_enc": "gOhx3nVky1OXZiJ7Qbj+RYWlWNcENdnLZycHoU2HZQenC1YNthN9w/tuJLE6W/WPqxIXlmmH7U4sFo2HLtblf6/nHZCWV24dbk2wsBLdk4puE4bA/nlVj3iqVaKp45kncJrs510faaQpTmYC07mwkYWr6Y+adr3eqYYrVxpC704FFoHpmi7o8zWcYTJraUGB+eEzq4jPknB/9NzAYZiIHB8FoH3oi47nn6DsnNMIvEaLYfteSEXILtx4BUejh+lEmyupOaiJUMd/aCpP"
     },
     {
       "buildName": "mob-fx6x-sx4x",
@@ -430,16 +431,17 @@
         "Skorpio X45"
       ],
       "androidVersion": "15",
-      "version": "3.25.001",
+      "version": "3.29.008",
       "artifactType": "espresso",
       "gmsType": "gms",
-      "fileSize": 34538722,
-      "sha256": "13647c85af965abb031403dd78e333fc17fdbd039cf92562699a662719e0c433",
+      "fileSize": 192474718,
+      "sha256": "26f7f8fa6c152b0af7035e927d292f2eef44fdb15b00b8465db941d643617d32",
       "legacy": false,
-      "espressoVersion": "3.25.001",
-      "espressoFwFolder": "3.25.009",
-      "cdnUrl_enc": "gG4Xp98Vj8epNg5wWiQg3gS+3D++beS5v7qkcG1kS1/dFmh6TJhRUNrl7d1HBqxKinuADzgINfjIYU/o12ukjgZ6rdIH8pZ16QoP/1HQEFvadfbiYxrW6MqXJ9Y5z5f7maJ/y2XWLuoEoTG3ZocLOD93DSk3KUzUdVWjgwsjvKnTqsfNbXaqtB2hMJecnjn2GwonCAY6N02oAJ7BZQZvZF7QQdwu5MmBJB7MVA9kqOPHcQm2XG5RwCyKdw==",
-      "cdnUrlVerified": true
+      "espressoVersion": "3.29.008",
+      "espressoFwFolder": "3.29.028",
+      "cdnUrl_enc": "P1H4ZT5HEYjha909ja5LyuYpYCDZD2lx7Cec+KSpDhOePGxU/IdJ15eBZymZKjcK1mRaLcLXR3qNAd2g3V8IHe1TWrNzjLfpewumCwUpWS5Hnj5nc/w6eoFf1QhWvxf+kMp0ovTS5xEY3NDqEiVjwCdTA9G4tJc2ZSBHr7w5vk3HiZHiEOs1qkuVtB1rq5Guc8xU4KLXBrEdpTVvlfHz6e4h6FGF9WVGdrBHkaS1C3NqHW7GeYmU6hMXdavRYw==",
+      "cdnUrlVerified": true,
+      "previousCdnUrl_enc": "5UVzdlwrjrpvIFRm+T4NmI09xv5JSnm6deOqiPN01Fz8BbaspYpxafc3WIW58rnIa7IP4FcQ/eKSP/BgL0HmGUVGIzjmfFvanNz7wnRHDh11Ajn7XJOl4wj747dPJRtD8IY8OY0w6E0YijwDI04vcIck7kxB1B2V5QNGTR6Mt24UIYjvybeCwdVIYzI27ddHcNVRSioJAVSR+EjpBulm71es6nd3zPtuQhhha8vke+rnCFBWWvuiuG2sig=="
     }
   ],
   "deviceModels": {
@@ -513,8 +515,8 @@
         "Skorpio X45"
       ],
       "verified": true,
-      "note": "Falcon (portale rinominato 'Falcon X60/65', URL slug storico 'falcon-x40-x45') + Skorpio X40/45: firmware condiviso, cartella CDN comune FX6X-SX4X/A15. NON ancora interscambiabile con mob-dl4490 (Memor/Joya) - vedi nota architettura in backlog."
+      "note": "Falcon (portale rinominato 'Falcon X60/65', URL slug storico 'falcon-x40-x45') + Skorpio X40/45: firmware condiviso, cartella CDN FX6X-SX4X/A15 fino alla 3.25, DL-4490/A15 (comune a mob-dl4490) dalla 3.29: stesso FULL ed Espresso, ma basi INCR diverse, quindi prodotto separato."
     }
   },
-  "publishedAt": "2026-10-08T02:15:24Z"
+  "publishedAt": "2026-12-28T18:41:35Z"
 }
